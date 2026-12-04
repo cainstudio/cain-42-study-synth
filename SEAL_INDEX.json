@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "synth-synthesized-operator-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "decision_id": "fd_45980a2af08a4daab15f9e0e",
+   "ip_flagged": 0,
+   "merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+   "seal_label": "OMEGA-000000949",
+   "seal_number": 949,
+   "sealed_at": "2026-11-29T16:57:33Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_synth_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

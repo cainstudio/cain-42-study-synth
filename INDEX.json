@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "synth-synthesized-operator-2026-11-29",
+  "seal": "OMEGA-000000949",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T16:57:33Z",
+  "sealed_merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
